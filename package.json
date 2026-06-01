@@ -1,0 +1,12 @@
+{
+  "name": "exercicio-less-m17",
+  "version": "1.0.0",
+  "description": "Exercício do Módulo 17 — conversão de estilos para LESS",
+  "scripts": {
+    "compile": "lessc styles.less styles.css",
+    "watch": "lessc --watch styles.less styles.css"
+  },
+  "devDependencies": {
+    "less": "^4.2.0"
+  }
+}
