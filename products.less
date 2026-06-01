@@ -1,0 +1,95 @@
+
+@import "variables";
+@import "mixins";
+
+
+@product-colors: {
+    primary: @color-primary;
+    secondary: #2563eb;
+    success: #16a34a;
+    warning: #d97706;
+}
+
+section {
+    padding: @spacing-xl 0;
+
+    .container {
+        .container-base();
+    }
+
+    h2 {
+        font-size: @font-size-h2;
+        font-weight: @font-weight-bold;
+        color: @color-header-bg;
+        margin-bottom: @spacing-lg;
+        position: relative;
+        padding-bottom: @spacing-sm;
+
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background-color: @color-primary;
+            border-radius: @border-radius-sm;
+        }
+    }
+
+    .products {
+        .list-reset();
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: @spacing-md;
+
+        
+        @media @breakpoint-md {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media @breakpoint-sm {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .product-item {
+        .card-base();
+        padding: @spacing-sm;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: @spacing-xs;
+
+        img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: @border-radius-md;
+            background-color: @color-border;
+        }
+
+        h4 {
+            font-size: @font-size-h4;
+            font-weight: @font-weight-bold;
+            color: @color-header-bg;
+            margin-top: @spacing-xs;
+        }
+
+        p {
+            font-size: @font-size-sm;
+            color: @color-text-light;
+            line-height: 1.5;
+            flex: 1;
+        }
+
+        .product-button {
+            .button-base(@color-primary, @color-white, @color-primary-dark);
+            margin-top: @spacing-xs;
+            width: 100%;
+            text-align: center;
+        }
+    }
+}

@@ -1,0 +1,59 @@
+
+.flex-center() {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.flex-between() {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.container-base() {
+    max-width: @container-max-width;
+    margin: 0 auto;
+    padding: @container-padding;
+}
+
+
+.list-reset() {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.button-base(@bg, @color, @bg-hover) {
+    display: inline-block;
+    background-color: @bg;
+    color: @color;
+    padding: @spacing-xs @spacing-md;
+    border-radius: @border-radius-sm;
+    text-decoration: none;
+    font-weight: @font-weight-bold;
+    font-size: @font-size-sm;
+    transition: @transition-default;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        background-color: @bg-hover;
+    }
+}
+
+
+.card-base() {
+    background-color: @color-card-bg;
+    border-radius: @border-radius-md;
+    box-shadow: @box-shadow-card;
+    transition: @transition-default;
+
+    &:hover {
+        box-shadow: @box-shadow-hover;
+        transform: translateY(-4px);
+    }
+}
